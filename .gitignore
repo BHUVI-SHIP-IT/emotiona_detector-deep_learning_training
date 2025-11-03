@@ -1,0 +1,12 @@
+tfenv/
+__pycache__/
+*.pyc
+*.pyo
+*.h5
+*.json
+*.dll
+*.pyd
+*.lib
+.DS_Store
+.vscode/
+*.ipynb_checkpoints
